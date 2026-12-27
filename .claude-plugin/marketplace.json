@@ -1,0 +1,14 @@
+{
+  "name": "people-on-the-prompt",
+  "owner": {
+    "name": "People on the Prompt"
+  },
+  "plugins": [
+    {
+      "name": "imprint",
+      "source": "./people-on-the-prompt",
+      "description": "Your private creative mirror: where you lose time with AI and where the creative reins slip."
+    }
+  ],
+  "description": "People on the Prompt: tools for creating with AI while keeping the creative reins."
+}

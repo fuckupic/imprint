@@ -1,0 +1,32 @@
+# People on the Prompt
+
+Tools for creating with AI while keeping the creative reins.
+
+**Early test version.** Expect rough edges.
+
+## Imprint
+
+A private mirror of how you work with AI, built from your own Claude Code sessions:
+
+- **Where you lose time:** corrections you keep making, each with a rule for your AI
+- **Where the reins slip:** creative roles the AI ended up holding
+- **How you work:** your recurring workflows step by step. Who holds each step: You, Together, or AI. What to do without AI, and the usual trap.
+- **Choose what to share:** a shareable, principle level version of each workflow. Nothing is sent anywhere. You download a file and share it yourself, if you want.
+
+### Install
+
+In Claude Code:
+
+```
+/plugin marketplace add fuckupic/imprint
+/plugin install imprint@people-on-the-prompt
+/imprint
+```
+
+`/imprint 30` looks at the last 30 days. `/plugin update` gets new versions.
+
+### Where your data goes
+
+Your sessions stay on your computer. The analysis runs through your own Claude account, so excerpts go to Anthropic exactly as in normal Claude Code use. Nothing is sent to People on the Prompt. Results are saved only in `~/.imprint/`. Delete it any time.
+
+Czech guide for testers: [Imprint-navod-pro-testery.pdf](Imprint-navod-pro-testery.pdf)
