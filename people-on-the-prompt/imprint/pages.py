@@ -89,6 +89,7 @@ def _blocks_page(cards):
 
 
 def write_pages(out, cards, wf):
+    (out / "workflows.json").write_text(json.dumps(wf, ensure_ascii=False, indent=1), encoding="utf-8")
     blocks = [{"i": i, "title": c.get("title", ""), "project": c.get("project") or "Other", "date": (c.get("start") or "")[:10]} for i, c in enumerate(cards)]
     (out / "workflows.html").write_text(_page("How you work",
         '<aside><div class="brand"><div><b>How you work</b><small>From your own sessions</small></div></div><div class="tabs"><button id="t-wf">Workflows</button><button id="t-p">Projects</button></div><div id="nav"></div><a class="back" href="imprint.html">Back to your Imprint</a> <a class="back" href="share.html">Choose what to share</a></aside><main><div class="in" id="det"></div></main>',

@@ -10,7 +10,7 @@ A private mirror of how you work with AI, built from your own Claude Code sessio
 
 - **Where you lose time:** corrections you keep making, each with a rule for your AI
 - **Where the reins slip:** creative roles the AI ended up holding
-- **How you work:** your recurring workflows step by step. Who holds each step: You, Together, or AI. What to do without AI, and the usual trap.
+- **How you work:** your recurring workflows as cards, step by step. A hand marks every step a person holds (the hand shows what you do there: brief, pick, send back, test, decide). A handshake marks steps you do together with AI. AI steps have no hand. Plus what a human holds and the usual trap.
 - **Choose what to share:** a shareable, principle level version of each workflow. Nothing is sent anywhere. You download a file and share it yourself, if you want.
 
 ### Install
