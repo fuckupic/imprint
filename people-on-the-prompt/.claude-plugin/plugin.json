@@ -1,6 +1,6 @@
 {
   "name": "imprint",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Private creative mirror from your own Claude Code sessions. Runs locally with your own Claude. Nothing is uploaded.",
   "author": {
     "name": "People on the Prompt"

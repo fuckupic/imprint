@@ -34,4 +34,8 @@ const p=payload();document.getElementById('dl').disabled=!p.length;document.getE
 document.getElementById('note').textContent=p.length?p.length+' workflow(s) selected. Saved only where you download it.':'Nothing selected. Nothing leaves this page unless you download it and send it yourself.'}
 document.getElementById('dl').onclick=()=>{const p=payload();if(!p.length)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({format:'imprint-share/3',workflows:p},null,2)],{type:'application/json'}));a.download='my-workflows.json';a.click();document.getElementById('note').textContent='Saved as my-workflows.json. To share it, click Send to People on the Prompt and drop the file there.'};
 document.getElementById('cp').onclick=async()=>{const p=payload();if(!p.length)return;await navigator.clipboard.writeText(asText(p));document.getElementById('note').textContent='Copied. Paste it wherever you want.'};
+
+function b64(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+document.getElementById('go').onclick=e=>{const p=payload();if(!p.length){e.preventDefault();document.getElementById('note').textContent='Pick a level for at least one workflow first.';return}
+e.currentTarget.href='https://people-on-the-prompt.vercel.app/share.html#d='+b64(JSON.stringify({format:'imprint-share/3',workflows:p}))};
 render();

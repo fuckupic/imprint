@@ -11,7 +11,7 @@ A private mirror of how you work with AI, built from your own Claude Code sessio
 - **Where you lose time:** corrections you keep making, each with a rule for your AI
 - **Where the reins slip:** creative roles the AI ended up holding
 - **How you work:** your recurring workflows as cards, step by step. A hand marks every step a person holds (the hand shows what you do there: brief, pick, send back, test, decide). A handshake marks steps you do together with AI. AI steps have no hand. Plus what a human holds and the usual trap.
-- **Choose what to share:** a shareable, principle level version of each workflow. Nothing is sent anywhere. You download a file and, if you want, send it to the gallery at https://people-on-the-prompt.vercel.app, where every workflow is reviewed before it goes up.
+- **Choose what to share:** a shareable, principle level version of each workflow. Nothing is sent anywhere. If you want, one click on "Send to People on the Prompt" opens https://people-on-the-prompt.vercel.app with your chosen cards already loaded. Nothing is sent until you check the preview and press Send there. Every workflow is reviewed before it goes up.
 
 ### Install
 
